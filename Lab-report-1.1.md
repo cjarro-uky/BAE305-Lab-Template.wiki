@@ -21,6 +21,12 @@ Or perhaps a nicer smaller, centered image like this (using html):
   <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%/>
   <figcaption>This is my caption text.</figcaption>
 </figure>
+
+<figure>
+  <img src="https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg;fit=crop&amp;w=1000&amp;q=80" alt="">
+  <figcaption>Another caption try.</figcaption>
+</figure>
+
 Also I can include math functions like this:
 
 $$V(V) = I(A)*R(&Omega;)$$
