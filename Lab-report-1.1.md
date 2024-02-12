@@ -13,8 +13,7 @@ Like this:
 Or perhaps a nicer, smaller image like this (using html):
 
 :::{figure,myclass} markdown-fig
-<img src="https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg" alt="printscreen" class="bg-primary mb-1" width="200px">
-
+<img src="https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg" alt="printscreen" class="bg-primary mb-1" width="400px">
 This is a caption in **Markdown**!
 :::
 
