@@ -14,7 +14,8 @@ Or perhaps a nicer, smaller image like this (using html):
 
 <p align="left">
   <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
-*Figure 2. Figure 2 Caption.*</p>
+  <em>Figure 2. Figure 2 Caption.</em>
+</p>
 
 *Figure 2. Figure 2 Caption.*
 
