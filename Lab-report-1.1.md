@@ -51,8 +51,8 @@ void recvWithEndMarker() {
 ```
 Also I can make **bold** and *emphatic* statements and add tables like this:
 
-*Table 2. Table 2 Caption*
 
+*Table 2. Table 2 Caption*
 | Variable | Value |
 |:--:|---|
 |   V      | 5 V   |
