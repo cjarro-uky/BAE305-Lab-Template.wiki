@@ -12,6 +12,12 @@ Like this:
 
 Or perhaps a nicer, smaller image like this (using html):
 
+:::{figure,myclass} markdown-fig
+<img src="https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg" alt="printscreen" class="bg-primary mb-1" width="200px">
+
+This is a caption in **Markdown**!
+:::
+
 <p align="left">
   <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
   <em>Figure 2. Figure 2 Caption.</em>
