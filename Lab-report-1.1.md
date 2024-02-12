@@ -10,11 +10,11 @@ Like this:
 |:-|
 | *Figure 1. Figure 1 Caption* |
 
-Or perhaps a nicer smaller, centered image like this (using html):
+Or perhaps a nicer, smaller image like this (using html):
 
 <p align="left">
   <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
-</p>
+*Figure 2. Figure 2 Caption.*</p>
 
 *Figure 2. Figure 2 Caption.*
 
