@@ -8,13 +8,13 @@ This report includes text and also figures that I linked from my repository.
 Like this:
 | ![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg) |
 |:--|
-| *Figure 1. Figure 1 Caption* |
+| ***Figure 1. Figure 1 Caption*** |
 
 Or perhaps a nicer, smaller image like this (using html):
 
 | <p align="center">  <img src="https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg" width=50%> </p> |
 |:--:|
-| *Figure 2. Figure 2 Caption* |
+| ***Figure 2. Figure 2 Caption*** |
 
 
 Also I can include math functions like this:
