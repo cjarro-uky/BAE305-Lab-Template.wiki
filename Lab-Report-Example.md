@@ -69,7 +69,7 @@ void recvWithEndMarker() {
 The results obtained for step 1.1 of this lab are shown in the table below.
 
 **Resistor Values Table**
-|Expected Value (Ohms)|Measured Value (Ohms)|Within Tolerance|
+|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
 |----------|----------|----------|
 |100K|99.89K|Yes|
 |21|45|No|
@@ -77,7 +77,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
 **Capacitor Values Table**
-|Expected Value (uF)|Measured Value (uF)|Within Tolerance|
+|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
 |----------|----------|----------|
 |1|1.05|Yes|
 |0.0002|0.032|No|
