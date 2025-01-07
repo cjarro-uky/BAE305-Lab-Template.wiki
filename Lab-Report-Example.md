@@ -11,7 +11,7 @@ List materials used in the lab (not the testing equipment, but that used to buil
 4 Resistors, 4 Capacitors
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (*Do not copy and paste from lab assignment.*) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
+Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
 1. What *YOU* did. How *YOU* did it.
