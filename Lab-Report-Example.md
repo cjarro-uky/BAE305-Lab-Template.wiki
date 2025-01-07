@@ -17,9 +17,9 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 
 1. What *YOU* did. How *YOU* did it.
 2. We solder the resistors to a solder bread board.
-> We set the temperature of the soldering iron to 700 &deg;C.
-> We tinned the soldering iron.
-> We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
+>  - We set the temperature of the soldering iron to 700 &deg;C.
+- We tinned the soldering iron.
+- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
 ![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg)
 
