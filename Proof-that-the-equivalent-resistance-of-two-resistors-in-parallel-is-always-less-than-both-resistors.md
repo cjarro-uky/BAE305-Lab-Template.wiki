@@ -1,6 +1,6 @@
 Having two resistors R1 and R2. When they are connected in parallel their equivalent resistance is given by:
 
-$R_{EQ} = \frac{R_1.R_2}{R_1+R_2}$
+$R_{EQ} = \Large\frac{R_1.R_2}{R_1+R_2}$
 
 Now, to prove $R_{EQ}$ is less than $R_1$, we can have:
 
