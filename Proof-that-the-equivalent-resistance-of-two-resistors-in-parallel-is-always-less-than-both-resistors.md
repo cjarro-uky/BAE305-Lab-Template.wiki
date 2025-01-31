@@ -4,11 +4,11 @@ $R_{EQ} = \Large\frac{R_1 \cdot R_2}{R_1+R_2}$
 
 Now, to prove $R_{EQ}$ is less than $R_1$, we can have:
 
-$R_1 - R_{EQ} = R_1 − \Large\frac{R_1.R_2}{R_1+R_2} = \Large\frac{R_1*(R_1+R_2) − R_1R_2}{R_1+R_2}$
+$R_1 - R_{EQ} = R_1 − \Large\frac{R_1 \cdot R_2}{R_1+R_2} = \Large\frac{R_1 \cdot (R_1+R_2) − R_1R_2}{R_1+R_2}$
 
-$R_1 - R_{EQ} = \Large\frac{R_1^2 + R_1*R_2 − R_1 R_2}{R_1+R_2}$
+$R_1 - R_{EQ} = \Large\frac{R_1^2 + R_1 \cdot R_2 − R_1 R_2}{R_1+R_2}$
 
-$R_1 - R_{EQ} = 
+$R_1 - R_{EQ} = \Large\frac{R_1^2}{R_1+R_2} + \Large\frac{
 R12is not negative. Similarly R1 + R2 is positive. HenceR12is not negative. Similarly R1 + R2 is positive. Hence
 R1−R1R2R1+R2>0R1−R1R2R1+R2>0
 ⟹R1>R1R2R1+R2⟹R1>R1R2R1+R2
