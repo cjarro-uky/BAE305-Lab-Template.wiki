@@ -10,7 +10,7 @@ $R_1 - R_{EQ} = \Large\frac{R_1^2 + R_1 R_2 − R_1 R_2}{R_1+R_2}$
 
 $R_1 - R_{EQ} = \Large\frac{R_1^2}{R_1+R_2}$
 
-Neither $R_1^2$ nor $R_2$ are negative. Hence:
+Neither $R_1^2$ nor $R_1+R_2$ are negative. Hence:
 
 $\Large\frac{R_1^2}{R_1+R_2} \gt 0$
 
