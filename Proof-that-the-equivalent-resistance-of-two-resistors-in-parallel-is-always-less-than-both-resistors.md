@@ -2,8 +2,11 @@ Having two resistors R1 and R2. When they are connected in parallel their equiva
 
 $R_{EQ} = \frac{R_1.R_2}{R_1+R_2}$
 
-Req=R1R2R1+R2
-NowR1−R1R2R1+R2=R1(R1+R2)−R1R2R1+R2NowR1−R1R2R1+R2=R1(R1+R2)−R1R2R1+R2
+Now, to prove $R_{EQ}$ is less than $R_1$, we can have:
+
+$R_1 − \frac{R_1.R_2}{R_1+R_2} = \frac{R_1*(R_1+R_2) − R_1R_2}{R_1+R_2}$
+
+NowR1−R1R2R1+R2=R1(R1+R2)−R1R2R1+R2
 =R12+R1R2−R1R2R1+R2=R12R1+R2=R12+R1R2−R1R2R1+R2=R12R1+R2
 R12is not negative. Similarly R1 + R2 is positive. HenceR12is not negative. Similarly R1 + R2 is positive. Hence
 R1−R1R2R1+R2>0R1−R1R2R1+R2>0
