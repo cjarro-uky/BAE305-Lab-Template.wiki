@@ -10,12 +10,20 @@ $R_1 - R_{EQ} = \Large\frac{R_1^2 + R_1 R_2 − R_1 R_2}{R_1+R_2}$
 
 $R_1 - R_{EQ} = \Large\frac{R_1^2}{R_1+R_2}$
 
-Neither $R_1$ nor $R_2$ are negative. Hence:
+Neither $R_1^2$ nor $R_2$ are negative. Hence:
 
 $\Large\frac{R_1^2}{R_1+R_2} \gt 0$
-R1−R1R2R1+R2>0R1−R1R2R1+R2>0
-⟹R1>R1R2R1+R2⟹R1>R1R2R1+R2
- Similarly it can be proved easily Similarly it can be proved easily
-R2>R1R2R1+R2R2>R1R2R1+R2
- Hence the total resistance of two resistances in parallel is less than the  Hence the total resistance of two resistances in parallel is less than the 
-individual resistance of the resistorsindividual resistance of the resistors
+
+which means that:
+
+$R_1 - R_{EQ} \gt 0$
+
+So:
+
+$R_1 \gt R_{EQ}$
+
+You can also subtract $R_{EQ}$ from $R_2$ and find that:
+
+$R_2 \gt R_{EQ}$
+
+Hence the equivalent resistance of two resistances in parallel is less than the resistance of each of the resistors.
