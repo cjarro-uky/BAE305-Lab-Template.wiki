@@ -1,6 +1,6 @@
 Having two resistors R1 and R2. When they are connected in parallel their equivalent resistance is given by:
 
-$R_[EQ]=R_1.R_2/R_1+R_2$
+$R_{EQ}=R_1.R_2/R_1+R_2$
 
 Req=R1R2R1+R2
 NowR1−R1R2R1+R2=R1(R1+R2)−R1R2R1+R2NowR1−R1R2R1+R2=R1(R1+R2)−R1R2R1+R2
