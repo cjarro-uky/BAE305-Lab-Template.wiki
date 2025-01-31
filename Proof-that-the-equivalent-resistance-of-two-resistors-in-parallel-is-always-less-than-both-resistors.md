@@ -22,8 +22,8 @@ So:
 
 $R_1 \gt R_{EQ}$
 
-You can also subtract $R_{EQ}$ from $R_2$ and find that:
+You can similarly subtract $R_{EQ}$ from $R_2$ and find that:
 
 $R_2 \gt R_{EQ}$
 
-Hence the equivalent resistance of two resistances in parallel is less than the resistance of each of the resistors.
+Hence the equivalent resistance of two resistors in parallel is less than the resistance of each resistor.
