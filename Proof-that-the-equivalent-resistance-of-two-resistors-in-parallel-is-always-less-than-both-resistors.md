@@ -1,0 +1,12 @@
+Having two resistors R1 and R2. When they are connected in parallel their equivalent resistance is given by:
+
+Req=R1R2R1+R2Req=R1R2R1+R2
+NowR1−R1R2R1+R2=R1(R1+R2)−R1R2R1+R2NowR1−R1R2R1+R2=R1(R1+R2)−R1R2R1+R2
+=R12+R1R2−R1R2R1+R2=R12R1+R2=R12+R1R2−R1R2R1+R2=R12R1+R2
+R12is not negative. Similarly R1 + R2 is positive. HenceR12is not negative. Similarly R1 + R2 is positive. Hence
+R1−R1R2R1+R2>0R1−R1R2R1+R2>0
+⟹R1>R1R2R1+R2⟹R1>R1R2R1+R2
+ Similarly it can be proved easily Similarly it can be proved easily
+R2>R1R2R1+R2R2>R1R2R1+R2
+ Hence the total resistance of two resistances in parallel is less than the  Hence the total resistance of two resistances in parallel is less than the 
+individual resistance of the resistorsindividual resistance of the resistors
