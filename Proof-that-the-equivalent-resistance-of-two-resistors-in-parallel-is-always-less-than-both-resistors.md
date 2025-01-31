@@ -8,8 +8,9 @@ $R_1 - R_{EQ} = R_1 − \Large\frac{R_1 \cdot R_2}{R_1+R_2} = \Large\frac{R_1 \c
 
 $R_1 - R_{EQ} = \Large\frac{R_1^2 + R_1 \cdot R_2 − R_1 R_2}{R_1+R_2}$
 
-$R_1 - R_{EQ} = \Large\frac{R_1^2}{R_1+R_2} + \Large\frac{
-R12is not negative. Similarly R1 + R2 is positive. HenceR12is not negative. Similarly R1 + R2 is positive. Hence
+$R_1 - R_{EQ} = \Large\frac{R_1^2}{R_1+R_2}$
+
+Neither $R_1$ nor $R_2$ are negative. Hence:
 R1−R1R2R1+R2>0R1−R1R2R1+R2>0
 ⟹R1>R1R2R1+R2⟹R1>R1R2R1+R2
  Similarly it can be proved easily Similarly it can be proved easily
