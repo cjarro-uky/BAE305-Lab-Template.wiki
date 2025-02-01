@@ -1,6 +1,6 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
 # Lab 1 – Well-Equipped
-* By: Carlos Jarro and Anna Conda
+* By: Brynn Cooper and Elizabeth Frericks 
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
