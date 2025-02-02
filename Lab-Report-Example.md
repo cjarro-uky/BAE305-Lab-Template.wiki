@@ -24,10 +24,10 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 *Caption goes here*
 
 Or perhaps a nicer smaller, centered image like this (using html):
-<figure markdown="span">
-  ![Image title](https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg){ width="300" }
+<p align="center">
+  <img src=https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg width=50% >
   <figcaption>Caption goes here too</figcaption>
-</figure>
+</p>
 
 
 # Test Equipment
