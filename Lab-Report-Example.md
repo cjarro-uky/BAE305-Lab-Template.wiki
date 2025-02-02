@@ -21,6 +21,7 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
 ![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/Cable.jpg)
+*Caption goes here*
 
 Or perhaps a nicer smaller, centered image like this (using html):
 
