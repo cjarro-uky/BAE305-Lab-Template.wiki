@@ -24,9 +24,11 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 *Caption goes here*
 
 Or perhaps a nicer smaller, centered image like this (using html):
-<p align="center"><img width=50% src="https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg" alt= "Caption">
-<p>
-  <figcaption><em>Caption goes here too</em></figcaption>
+<p align="center">
+<img width=50% src="https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg">
+</p>
+<p align="center">
+  <em>Caption goes here too</em>
 </p>
 
 
