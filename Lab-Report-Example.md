@@ -48,7 +48,7 @@ This section deals with the method for obtaining your results. Make sure to be c
 # Results
 The results obtained for Part 1 of this lab are shown in the table below.
 
-**Series Resistance Values**
+**Table 1. Series Resistance Values**
 |Resistance (&Omega;)|Measured Voltage Drop (V)|
 |----------|----------|
 |1000|1.197|
@@ -59,7 +59,7 @@ The measured current through the resistors was 1.23mA
    
 2. The results obtained for Part 2.1 of this lab are shown in the table below.
 
-**Measured Currents**
+**Table 2. Measured Currents**
 |Current Label|Current Measured (mA)|
 |----------|----------|
 |I<sub>1</sub>|1.83|
@@ -72,7 +72,7 @@ The measured current through the resistors was 1.23mA
 
 3. The results obtained for part 2.2 of this lab are shown in the table below.
 
-**Voltage Comparisons**
+**Table 3. Voltage Comparisons**
 |Voltage|Measured Voltage (V)|Calculated Voltage(V)|
 |-----------|----------|----------|
 |V<sub>1</sub>|8.43|8.601|
@@ -81,7 +81,7 @@ The measured current through the resistors was 1.23mA
 |V<sub>4</sub>|3.555|3.63|
 
 
-**Power Calculations**
+**Table 4. Power Calculations**
 |Circuit Element|Calculated Power(mW)|
 |----------|----------|
 |Source|2.196|
@@ -92,7 +92,7 @@ The measured current through the resistors was 1.23mA
 
 4. The results obtained for part 2.3 of this lab are shown in the table below.
 
-**Thevenin & Norton Equivalents**
+**Table 5. Thevenin & Norton Equivalents**
 ||Measured Value|Calculated Value|
 |----------|----------|----------|
 |V<sub>th</sub>|9.69V|9.518V|
