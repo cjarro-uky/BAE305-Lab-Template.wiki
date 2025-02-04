@@ -10,7 +10,8 @@ The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., 
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
 4 Resistors, 4 Capacitors
 
-# Assembly Procedures
+# Methods
+## Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
@@ -32,19 +33,19 @@ Or perhaps a nicer smaller, centered image like this (using html):
 </p>
 
 
-# Test Equipment
+## Test Equipment
 1. Fluke 87 V DMM
 2. Oscilloscope Tektronix TS2012
 3. Function Generator
 4. Power Supply
 
-# Test Procedures
+## Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
 * To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
 
-# Test Results
+# Results
 The results obtained for Part 1 of this lab are shown in the table below.
 
 **Series Resistance Values**
