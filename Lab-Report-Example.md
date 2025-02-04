@@ -22,14 +22,14 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
 ![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/Cable.jpg)
-*Caption goes here*
+*Figure 1. Caption goes here*
 
 Or perhaps a nicer smaller, centered image like this (using html):
 <p align="center">
 <img width=50% src="https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg">
 </p>
 <p align="center">
-  <em>Caption goes here too</em>
+  <em>Figure2. Caption goes here too</em>
 </p>
 
 
