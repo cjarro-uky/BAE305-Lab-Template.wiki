@@ -2,7 +2,7 @@
 # Lab 1 – Well-Equipped
 * By: Carlos Jarro and Anna Conda
 
-# Summary
+# Introduction
 Lab goal; summary of work performed; summary of outcome
 The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
 
