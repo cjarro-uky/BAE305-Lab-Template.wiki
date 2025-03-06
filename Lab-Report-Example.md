@@ -45,6 +45,21 @@ This section deals with the method for obtaining your results. Make sure to be c
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
 
+Include the code you used from the examples like this:
+```c++
+// the setup function runs once when you press reset or power the board
+void setup() {
+pinMode(LED_BUILTIN, OUTPUT); // initialize digital pin LED_BUILTIN as an output.
+}
+
+// the loop function runs over and over again forever
+void loop() {
+digitalWrite(LED_BUILTIN, HIGH); // turn the LED on (HIGH is the voltage level)
+delay(10); // wait for a second
+digitalWrite(LED_BUILTIN, LOW); // turn the LED off by making the voltage LOW
+delay(10); // wait for a second
+} 
+```
 # Results
 The results obtained for Part 1 of this lab are shown in the table below.
 
@@ -54,6 +69,8 @@ The results obtained for Part 1 of this lab are shown in the table below.
 |1000|1.197|
 |2200|2.670|
 |5100|6.125|
+
+Include the code you 
 
 # Discussion
 Answer every lab question in this section. You should do it within a written paragraph like the next one.
