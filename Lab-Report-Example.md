@@ -60,6 +60,7 @@ digitalWrite(LED_BUILTIN, LOW); // turn the LED off by making the voltage LOW
 delay(10); // wait for a second
 } 
 ```
+Or if you need to include a short piece of code in the same line you can do it with `analogWrite(pin, mappedvalue)
 # Results
 The results obtained for Part 1 of this lab are shown in the table below.
 
