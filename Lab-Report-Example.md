@@ -84,6 +84,7 @@ Think about the lab exercises and make any interesting observations or analyses 
 
 To insert an equation use the dollar sign:
 To calculate the equivalent resistor we used $\frac{1}{R_{eq}}=\frac{1}{R_1} + \frac{1}{R_2}$
+The RMS Value for a sinusoidal function is $V_{pk}*\frac{1}{\sqrt{2}}$
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
